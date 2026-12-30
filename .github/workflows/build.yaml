@@ -62,7 +62,7 @@ jobs:
         run: make dist
 
       - name: Test wheel
-        uses: actions-ext/python/test-wheel@ec67f82b3bd863948308a41ecb9e70547cbb19c7
+        uses: actions-ext/python/test-wheel@bf990e4d74d241214e633019febd122150d7d679
         with:
           module: ffn
 
